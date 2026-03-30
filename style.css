@@ -4,6 +4,10 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+html{
+    scroll-behavior: smooth;
+}
  
 body{
     background-color: #141414;
@@ -123,6 +127,7 @@ body{
 }
  
 .grid-filmes{
+    margin: 25PX 0;
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
@@ -171,3 +176,38 @@ body{
     padding: 20px 0;
     margin-top: 50px;
 }
+/*Ajustes Responsivos*/
+@media (max-width:768px) {
+
+ .flex-menu{
+    display: none;
+ }  
+ .titulo-filme{
+    font-size: 2rem;
+ } 
+ .sinopse{
+    font-size: 0. 9rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+ }
+.botoes-acao{
+    flex-direction: column;
+}
+.btn{
+    width: 100%;
+    justify-content: center;
+}
+
+} 
+@media (max-width:480px) {
+   .grid-filmes{
+    justify-content: center;
+   } 
+   .card-filme{
+    flex: 1 1 100%;
+    max-width: 100%;
+   }
+} 
+
